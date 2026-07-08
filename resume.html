@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume & Portfolio | Muhammad Alif Aiman</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="/src/css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo">ALIF.dev</a>
+            <div class="nav-links" id="nav-links">
+                <a href="index.html">Home</a>
+                <a href="resume.html">Resume</a>
+                <a href="goals.html">Goals</a>
+                <a href="skills.html">Skills</a>
+                <a href="eop.html">EOP</a>
+            </div>
+            <div style="display: flex; gap: 1rem;">
+                <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle Dark Mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="mobile-menu-btn" id="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="page-header container fade-in">
+        <h1>Resume_&_Portfolio</h1>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        
+        <div class="fade-in" style="text-align: right; margin-bottom: 2rem;">
+            <a href="/src/assets/Muhammad_Alif_Aiman_Resume.pdf" class="btn btn-primary" download><i class="fas fa-download"></i> Download Full Resume (PDF)</a>
+        </div>
+
+        <h2 class="fade-in" style="border-bottom: 2px solid var(--accent-blue); padding-bottom: 0.5rem; margin-bottom: 1.5rem;"><i class="fas fa-graduation-cap"></i> Education</h2>
+        
+        <section class="glass-card fade-in">
+            <div style="display: flex; justify-content: space-between; flex-wrap: wrap;">
+                <h3>Universiti Malaysia Terengganu (UMT)</h3>
+                <span style="font-family: var(--font-mono); color: var(--accent-code);">Oct 2023 – Mar 2027 (Expected)</span>
+            </div>
+            <p style="color: var(--text-primary); font-weight: 500;">Bachelor of Computer Science with Maritime Informatics (Hons.)</p>
+            <p style="color: var(--text-secondary);"><i class="fas fa-chart-line"></i> Current CGPA: 3.12</p>
+        </section>
+
+        <section class="glass-card fade-in">
+            <div style="display: flex; justify-content: space-between; flex-wrap: wrap;">
+                <h3>Kolej Matrikulasi Selangor</h3>
+                <span style="font-family: var(--font-mono); color: var(--accent-code);">2021 - 2023</span>
+            </div>
+            <p style="color: var(--text-primary); font-weight: 500;">Kolej Matrikulasi (Physical Science)</p>
+            <p style="color: var(--text-secondary);"><i class="fas fa-chart-line"></i> CGPA: 3.00</p>
+        </section>
+
+        <section class="glass-card fade-in">
+            <div style="display: flex; justify-content: space-between; flex-wrap: wrap;">
+                <h3>SMK Putrajaya Presint 9(1)</h3>
+                <span style="font-family: var(--font-mono); color: var(--accent-code);">2016 - 2020</span>
+            </div>
+            <p style="color: var(--text-primary); font-weight: 500;">Sijil Pelajaran Malaysia (SPM)</p>
+        </section>
+
+        <h2 class="fade-in" style="border-bottom: 2px solid var(--accent-blue); padding-bottom: 0.5rem; margin-top: 3rem; margin-bottom: 1.5rem;"><i class="fas fa-laptop-code"></i> Project Experience</h2>
+
+        <section class="glass-card fade-in">
+            <h3>AQuality: Smart Aquarium Assistant <span style="font-size: 0.9rem; color: var(--text-secondary); font-weight: 400;">(Final Year Project)</span></h3>
+            <ul>
+                <li style="margin-bottom: 0.5rem;"><i class="fas fa-check" style="color: var(--accent-code); margin-right: 0.5rem;"></i>Developed an IoT-based monitoring and management system for tracking water temperature, pH, and turbidity in real time.</li>
+                <li style="margin-bottom: 0.5rem;"><i class="fas fa-check" style="color: var(--accent-code); margin-right: 0.5rem;"></i>Integrated automated email alert notifications and feeding schedule management to improve monitoring efficiency.</li>
+                <li style="margin-bottom: 0.5rem;"><i class="fas fa-check" style="color: var(--accent-code); margin-right: 0.5rem;"></i>Designed and implemented the system using MVC architecture and MySQL database while ensuring efficient monitoring and system reliability.</li>
+            </ul>
+        </section>
+
+        <section class="glass-card fade-in">
+            <h3>Movie Review & Rating System</h3>
+            <ul>
+                <li style="margin-bottom: 0.5rem;"><i class="fas fa-check" style="color: var(--accent-code); margin-right: 0.5rem;"></i>Built a dynamic web application using JSP, Servlets, and MySQL with full CRUD functionality for movies, users, and reviews.</li>
+                <li style="margin-bottom: 0.5rem;"><i class="fas fa-check" style="color: var(--accent-code); margin-right: 0.5rem;"></i>Implemented role-based access control and secure user authentication for admin and regular users.</li>
+                <li style="margin-bottom: 0.5rem;"><i class="fas fa-check" style="color: var(--accent-code); margin-right: 0.5rem;"></i>Developed review and rating features with database integration to enhance user interaction and content management.</li>
+            </ul>
+        </section>
+
+        <section class="glass-card">
+            <h3>Veterinary Clinic Management System</h3>
+            <ul>
+                <li style="margin-bottom: 0.5rem;"><i class="fas fa-check" style="color: var(--accent-code); margin-right: 0.5rem;"></i>Developed appointment scheduling and inventory management modules using Java EE technologies and MVC architecture.</li>
+                <li style="margin-bottom: 0.5rem;"><i class="fas fa-check" style="color: var(--accent-code); margin-right: 0.5rem;"></i>Implemented backend validation and troubleshooting logic to prevent appointment slot conflicts and improve operational efficiency.</li>
+                <li style="margin-bottom: 0.5rem;"><i class="fas fa-check" style="color: var(--accent-code); margin-right: 0.5rem;"></i>Designed database operations and administrative features to support daily clinic management activities.</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Muhammad Alif Aiman. Built with <i class="fas fa-heart" style="color: var(--accent-blue);"></i> & Code.</p>
+        </div>
+    </footer>
+
+    <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>
